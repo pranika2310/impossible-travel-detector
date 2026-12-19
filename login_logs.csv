@@ -1,0 +1,8 @@
+timestamp,user,ip,city,latitude,longitude,status
+2026-12-10T09:00:00Z,alex.morgan,192.0.2.10,New York,40.7128,-74.0060,success
+2026-12-10T09:10:00Z,jordan.lee,198.51.100.25,London,51.5074,-0.1278,success
+2026-12-10T09:20:00Z,taylor.reed,203.0.113.30,San Francisco,37.7749,-122.4194,success
+2026-12-10T09:30:00Z,alex.morgan,192.0.2.20,Tokyo,35.6762,139.6503,success
+2026-12-10T09:40:00Z,jordan.lee,198.51.100.45,Tokyo,35.6762,139.6503,failed
+2026-12-10T10:10:00Z,jordan.lee,198.51.100.25,London,51.5074,-0.1278,success
+2026-12-10T11:20:00Z,taylor.reed,203.0.113.40,Singapore,1.3521,103.8198,success

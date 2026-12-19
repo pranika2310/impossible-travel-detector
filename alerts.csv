@@ -1,0 +1,3 @@
+user,first_timestamp,first_city,first_ip,first_latitude,first_longitude,first_status,second_timestamp,second_city,second_ip,second_latitude,second_longitude,second_status,distance_km,elapsed_minutes,speed_kmh,speed_limit_kmh,minimum_distance_km
+alex.morgan,2026-12-10T09:00:00Z,New York,192.0.2.10,40.7128,-74.0060,success,2026-12-10T09:30:00Z,Tokyo,192.0.2.20,35.6762,139.6503,success,10851.73,30.0,21703.47,900,500
+taylor.reed,2026-12-10T09:20:00Z,San Francisco,203.0.113.30,37.7749,-122.4194,success,2026-12-10T11:20:00Z,Singapore,203.0.113.40,1.3521,103.8198,success,13582.1,120.0,6791.05,900,500
